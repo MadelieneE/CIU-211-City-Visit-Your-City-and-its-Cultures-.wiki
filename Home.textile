@@ -11,3 +11,12 @@ Gary's Research!
 Ideas on website design
 Madeliene's Research
 Plugins
+
+
+Description: 
+
+Home
+Gary's Research! (Gary's research)
+Ideas on website design (our ideas on design)
+Madeliene's Research (Maddy's research) 
+Plugins (the plugins that we used for website)
