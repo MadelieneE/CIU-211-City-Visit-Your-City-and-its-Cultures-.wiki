@@ -4,11 +4,11 @@ UpdraftPlus Author: UpdraftPlus.Com, DavidAnderson
 
 Brizy Author: Brizy.io 
 
-NextGEN Gallery By Imagely
+NextGEN Gallery By Imagely https://wordpress.org/plugins/nextgen-gallery/
 
-Loginizer By Raj Kothari
+Loginizer By Raj Kothari https://wordpress.org/plugins/loginizer/
 
-Google Maps Easy By supsystic.com
+Google Maps Easy By supsystic.com https://wordpress.org/plugins/google-maps-easy/ 
 
 Images 
 
