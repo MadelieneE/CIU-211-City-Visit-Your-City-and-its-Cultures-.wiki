@@ -1,6 +1,6 @@
 Plugins 
 
-UpdraftPlus Author: UpdraftPlus.Com, DavidAnderson  
+UpdraftPlus Author: UpdraftPlus.Com, DavidAnderson https://en-au.wordpress.org/plugins/updraftplus/
 
 Brizy Author: Brizy.io 
 
