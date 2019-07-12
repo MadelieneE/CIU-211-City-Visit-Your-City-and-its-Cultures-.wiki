@@ -1,6 +1,9 @@
 bq. Welcome to our CIU-211-City-Visit-Your-City-and-its-Cultures- wiki by Madeliene Edwards & Gary Lam Thank you!
 
 About Project: 
+The point of our site is about comparing the different lifestyles of Brisbane and Hong Kong nightlife.And how Brisbane's lockout laws put strain on both businesses and creators. 
+Our Idea was to:
+Launch a site that after a certain amount of time turns black and/or freezes. The participant can no longer interact with the website and its content. After another set period of time, it comes back to life and the participant and once again interact with the website. This, however, will occur once again within the specified period of time. At the present moment it is in prototype stage. 
 
 
 
