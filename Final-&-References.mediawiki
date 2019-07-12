@@ -2,7 +2,7 @@ Plugins
 
 UpdraftPlus Author: UpdraftPlus.Com, DavidAnderson  
 
-
+Brizy Author: Brizy.io 
 
 Images 
 
